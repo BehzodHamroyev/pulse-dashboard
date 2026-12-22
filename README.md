@@ -2,6 +2,8 @@
 
 A demo analytics dashboard built with **React, TypeScript, Recharts and TanStack**. It shows how I build data-heavy interfaces: KPIs, charts, a filterable data table, live updates and role-based access, with loading, empty and error states handled on every screen.
 
+**Live demo:** https://behzodhamroyev.github.io/pulse-dashboard/
+
 > **Demo project.** All data is generated in the browser from a fixed seed. There are no real customers, orders or backend.
 
 ![Overview, dark mode](docs/screenshots/overview-dark.jpg)
