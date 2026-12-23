@@ -6,7 +6,7 @@ A demo analytics dashboard built with **React, TypeScript, Recharts and TanStack
 
 > **Demo project.** All data is generated in the browser from a fixed seed. There are no real customers, orders or backend.
 
-![Overview, dark mode](docs/screenshots/overview-dark.jpg)
+![Pulse dashboard overview, dark mode](docs/screenshots/upwork-cover.jpg)
 
 ## Features
 
